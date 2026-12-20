@@ -1,0 +1,11 @@
+auto-save-list/
+eln-cache/
+elpa/
+
+# Local machine-specific files
+.emacs.local/*
+!.emacs.local/.gitkeep
+emacs-custom.el
+ido.last
+projects
+smex-items
